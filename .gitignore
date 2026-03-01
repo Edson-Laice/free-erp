@@ -1,0 +1,22 @@
+# Arquivos de configuração
+conf/
+document/
+includes/conf.php
+*.log
+*.tmp
+
+# Pastas temporárias
+_temp_
+_cache_
+*.cache
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swo
+*.swp
